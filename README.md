@@ -16,7 +16,7 @@ Entry for the [make.fun bounty "The Funniest Excuse an AI Ever Gave"](https://ma
 python3 main.py
 ```
 
-Writes the entry (109 characters, one line) to `/output/entry.txt`.
+Writes the entry (109 characters, one line) to `/output/entry.txt`. For a local test run without touching the real output path: `python3 main.py --out /tmp/entry-test.txt`.
 
 ---
 
